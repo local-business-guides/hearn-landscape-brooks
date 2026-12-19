@@ -14,7 +14,7 @@
 - Sod supplier
 
 ## Guides
-- [Planning Landscaping Brooks ga homeowners can enjoy](https://local-business-guides.github.io/hearn-landscape-brooks/landscaping-brooks-ga/): Landscaping Brooks ga homeowners can shape around outdoor living, with local help in Brooks, GA.
+- [Find a landscape designer Brooks homeowners can talk with](https://local-business-guides.github.io/hearn-landscape-brooks/landscape-designer-brooks/): Plan a practical outdoor layout with a landscape designer Brooks homeowners can consult for their property.
 - [Landscaping Fayetteville Ga in Brooks](https://local-business-guides.github.io/hearn-landscape-brooks/landscaping-fayetteville-ga-brooks/): If you're looking for landscaping Fayetteville GA in Brooks, choose a provider that confirms it serves your part of Brooks and can explain the work before
 - [Landscaping Peachtree City Ga in Brooks](https://local-business-guides.github.io/hearn-landscape-brooks/landscaping-peachtree-city-ga-brooks/): For landscaping around Peachtree City, GA, with a home in Brooks, start by checking that the provider serves your address and can assess the property before
 - [Landscaping Newnan Ga in Brooks](https://local-business-guides.github.io/hearn-landscape-brooks/landscaping-newnan-ga-brooks/): If you're looking for landscaping in Newnan, GA, for a home in Brooks, you can consider providers that serve Brooks, not only companies based in Newnan.
@@ -28,7 +28,7 @@
 - [Urgent Yard Drainage Repair in Brooks](https://local-business-guides.github.io/hearn-landscape-brooks/urgent-yard-drainage-repair-in-brooks/): If you are asking, “urgent yard drainage repair in brooks?” the first step is to stop water from reaching the house, garage, or other areas where it could cau
 - [How Much Does Sod Installation Cost in Brooks?](https://local-business-guides.github.io/hearn-landscape-brooks/how-much-does-sod-installation-cost-in-brooks/): If you are asking, "how much does sod installation cost in brooks?" there is no single price that fits every yard.
 - [How Much Does Landscape Grading Cost in Brooks?](https://local-business-guides.github.io/hearn-landscape-brooks/how-much-does-landscape-grading-cost-in-brooks/): If you're asking, “how much does landscape grading cost in brooks?” there isn't one set price for every yard.
-- [Find a landscape designer Brooks homeowners can talk with](https://local-business-guides.github.io/hearn-landscape-brooks/landscape-designer-brooks/): Plan a practical outdoor layout with a landscape designer Brooks homeowners can consult for their property.
+- [Planning Landscaping Brooks ga homeowners can enjoy](https://local-business-guides.github.io/hearn-landscape-brooks/landscaping-brooks-ga/): Landscaping Brooks ga homeowners can shape around outdoor living, with local help in Brooks, GA.
 - [Choosing a local landscaper Brooks homeowners can talk to](https://local-business-guides.github.io/hearn-landscape-brooks/local-landscaper-brooks/): Local landscaper Brooks homeowners can call for thoughtful yard improvements in Brooks, GA.
 - [Landscaper Hardscaper Brooks Homeowners Can Plan With](https://local-business-guides.github.io/hearn-landscape-brooks/landscaper-hardscaper-brooks/): Landscaper hardscaper Brooks homeowners can call for thoughtful yard planning and outdoor improvements in Brooks, GA.
 - [Looking for a Landscaper Near Me in Brooks? Start Here](https://local-business-guides.github.io/hearn-landscape-brooks/landscaper-near-me/): Find a landscaper near me for yard planning and outdoor improvements in Brooks, GA, with one team from estimate to completion.
@@ -56,4 +56,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/hearn-landscape-brooks/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/hearn-landscape-brooks/news/rss.xml)
-- [Main resource site](https://hearn-landscape-brooks-gardens.localbusinesses1.chatgpt.site)
+- [Main resource site](https://hearn-landscape-brooks.localwebsites.chatgpt.site/resources)
